@@ -23,7 +23,7 @@ Only download it from this page. The release notes give the zip's SHA-256.
 ## Requirements
 
 - Blur for PC with [AMAX](https://amax-emu.com) installed (`amax` folder next to `Blur.exe`).
-- About 150 MB of free disk space.
+- About 150 MB of free disk space (1.5 GB the first time if your paks are not unpacked yet).
 - On LAN: **every player with the same pack version** (the "v1" in the tile's name). Otherwise some players miss
   tracks: likely crash.
 
@@ -41,6 +41,9 @@ Only download it from this page. The release notes give the zip's SHA-256.
 6. Wait for the green line "Pack 1.0 installed", then press a key.
 7. Start Blur as usual (with AMAX): *Multiplayer > LAN*, tile "Reversed Maps v1".
 
+The first install unpacks `cache\gamedata.pak` and `cache\root.pak` if they are still active (a few minutes, only
+once) and renames them to `.off`: the game ignores replaced files while their pak is there.
+
 ## Update
 
 1. Double-click `Check for updates.bat`: it tells which version is installed and whether a newer one exists.
@@ -55,7 +58,8 @@ files.
 ## Uninstall
 
 `Uninstall.bat` (as administrator if needed): every replaced file is put back, every added file is removed, the
-game is back exactly as it was. Then the `Blur_Reversed_Maps` folder can be deleted.
+game is back as it was, and the paks it set aside are renamed back (the unpacked files stay, the game ignores them).
+Then the `Blur_Reversed_Maps` folder can be deleted.
 
 ## Troubleshooting
 
