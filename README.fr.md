@@ -1,5 +1,7 @@
 # Blur – Reversed Maps (pack LAN)
 
+> **Pas encore publié : aucun téléchargement n’est disponible pour le moment.**
+
 *[English version: README.md](README.md)*
 
 **23 circuits inversés** pour Blur (PC), jouables en LAN et en course perso, avec des IA qui connaissent les

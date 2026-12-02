@@ -2,7 +2,7 @@
 
 ## v1.0
 
-First public release / première version publique.
+Not released yet / pas encore publiée.
 
 - 23 reversed tracks, "Reversed Maps v1" LAN tile, 19 AI and AI mods in custom races, career AI tweaks.
 - 23 circuits inversés, tuile LAN « Reversed Maps v1 », 19 IA et IA avec mods en course perso, IA de carrière

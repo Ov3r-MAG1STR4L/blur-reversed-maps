@@ -1,5 +1,7 @@
 # Blur – Reversed Maps (LAN pack)
 
+> **Not released yet: there is no download available for now.**
+
 *[Version française : README.fr.md](README.fr.md)*
 
 **23 reversed tracks** for Blur (PC), playable on LAN and in custom races, with AI that knows the new lines.
